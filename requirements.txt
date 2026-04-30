@@ -1,0 +1,11 @@
+langchain
+langchain-community
+langchain-huggingface
+pydantic
+typing-extensions
+pypdf
+sentence-transformers
+streamlit
+supabase
+python-dotenv
+pdfplumber
